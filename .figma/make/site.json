@@ -1,0 +1,10 @@
+{
+  "description": "Explore Lamula Professional Land Surveyors’ services, learn about the company, and request a consultation or surveying quote in Mbombela, South Africa.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
